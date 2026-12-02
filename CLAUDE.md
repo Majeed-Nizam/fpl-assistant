@@ -1,9 +1,10 @@
 # FPL Assistant: notes for Claude
 
 ## Working agreement
-Claude writes the code; the owner steers. Explain the *why* behind structure and Python
-patterns as you go, using math analogies (filters, estimation, detection) where they help.
-Keep each step small enough to read in one sitting.
+We build this together. The owner sets the design and makes the calls, and Claude writes
+most of the code. Explain the *why* behind structure and Python patterns as you go, using
+math analogies (filters, estimation, detection) where they help. Keep each step small
+enough to read in one sitting.
 
 ## Architecture
 Four components, kept separate:

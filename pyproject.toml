@@ -10,7 +10,6 @@ dependencies = [
 [project.optional-dependencies]
 dev = ["pytest>=8"]
 
-# Installing the package creates an `fpl` command that runs fpl.cli:main.
 [project.scripts]
 fpl = "fpl.cli:main"
 

@@ -3,6 +3,5 @@ __pycache__/
 *.egg-info/
 .pytest_cache/
 
-# Downloaded and generated data stays out of git: it's large and can be re-fetched
-# (except snapshots, which we back up separately).
+# downloaded data is large and can be re-fetched (snapshots are backed up separately)
 data/
